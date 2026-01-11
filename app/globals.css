@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Lunar';
+  src: url("/fonts/Cinzel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.Lunar {
+  font-family: 'Lunar';
+}
+
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
